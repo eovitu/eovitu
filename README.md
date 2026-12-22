@@ -8,5 +8,7 @@
 <a href="https://github.com/eovitu/torneio-pebolim"><img src="assets/readme/pebolim.svg" width="200" alt="Torneio Pebolim, foosball tournaments with live scores: React, TypeScript and Supabase" /></a>
 <a href="https://github.com/eovitu/doces-da-pati"><img src="assets/readme/doces.svg" width="200" alt="Doces da Pati, online store for a client: Next.js, TypeScript and Firebase" /></a>
 <br />
+<a href="https://github.com/eovitu/vela-atendimento"><img src="assets/readme/vela.svg" width="828" alt="Vela Atendimento, support chat where AI answers the basics and calls a person: Java 21, Spring Boot, Spring AI and Ollama" /></a>
+<br />
 <a href="https://www.linkedin.com/in/eovitu"><img src="assets/readme/linkedin.svg" width="828" alt="Victor Hugo Araujo on LinkedIn" /></a>
 </p>
