@@ -13,7 +13,7 @@ I completed the Systems Development technical program at SENAI Suíço-Brasileir
 
 | Project | What it is | Stack |
 | --- | --- | --- |
-| [E-commerce API](https://github.com/eovitu/spring-ecommerce-api/tree/develop) | Orders, stock reservations and simulated payments, with concurrency tests | Java 21, Spring Boot, PostgreSQL, RabbitMQ |
+| [E-commerce API](https://github.com/eovitu/spring-ecommerce-api) | Orders, stock reservations and simulated payments, with concurrency tests | Java 21, Spring Boot, PostgreSQL, RabbitMQ |
 | [Budget voice API](https://github.com/eovitu/orcamento-voz-api) | Educational budget API with transcription, tool calling and speech synthesis | Java, Spring Boot, Spring AI |
 | [Tournament manager](https://github.com/eovitu/torneio-pebolim) ([demo](https://torneio-pebolim.vercel.app)) | Scoring, standings and brackets, with tested game rules | React, TypeScript, Supabase |
 | [Os Doces da Pati](https://github.com/eovitu/doces-da-pati) ([live](https://doces-da-pati.vercel.app)) | Client storefront with cart, WhatsApp ordering and an admin area | Next.js, TypeScript, Firebase |
