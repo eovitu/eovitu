@@ -1,25 +1,16 @@
-<div align="center">
-  <img src="assets/images/banner.gif" width="600" alt="Profile banner" />
-</div>
+<a href="https://www.eovitu.com.br"><img src="assets/readme/hero.svg" width="100%" alt="VITU. Victor Hugo Araujo, back-end Java developer in São Paulo" /></a>
 
-# Victor Hugo Araujo
+I build APIs with Java, Spring Boot and PostgreSQL. I finished the Systems Development program at SENAI in December 2026 and I am looking for a junior back-end job.
 
-Junior back-end developer in São Paulo, Brazil. I build APIs with Java, Spring Boot and PostgreSQL.
-I completed the Systems Development technical program at SENAI Suíço-Brasileira in December 2026.
+<p align="center">
+<a href="https://empregaco.com.br"><img src="assets/readme/emprega.svg" width="828" alt="Emprega.co: jobs app for a social impact business in Paraisópolis. Tech lead. Java 21, Spring Boot, PostgreSQL, React Native, Azure and AWS" /></a>
+<br />
+<a href="https://github.com/eovitu/spring-ecommerce-api"><img src="assets/readme/ecommerce.svg" width="200" alt="E-commerce API: Java 21, Spring Boot, PostgreSQL and RabbitMQ" /></a>
+<a href="https://github.com/eovitu/orcamento-voz-api"><img src="assets/readme/orcamento.svg" width="200" alt="Orçamento por voz, a budget API that answers by voice: Java 21, Spring Boot and Spring AI" /></a>
+<a href="https://github.com/eovitu/torneio-pebolim"><img src="assets/readme/pebolim.svg" width="200" alt="Torneio Pebolim, foosball tournaments with live scores: React, TypeScript and Supabase" /></a>
+<a href="https://github.com/eovitu/doces-da-pati"><img src="assets/readme/doces.svg" width="200" alt="Doces da Pati, online store for a client: Next.js, TypeScript and Firebase" /></a>
+</p>
 
-[Portfolio](https://eovitu.com.br) · [LinkedIn](https://www.linkedin.com/in/eovitu)
+I share the tech lead role at Emprega.co with a teammate. Its code is private; the other four projects are open.
 
-## Projects
-
-| Project | What it is | Stack |
-| --- | --- | --- |
-| [E-commerce API](https://github.com/eovitu/spring-ecommerce-api) | Orders, stock reservations and simulated payments, with concurrency tests | Java 21, Spring Boot, PostgreSQL, RabbitMQ |
-| [Budget voice API](https://github.com/eovitu/orcamento-voz-api) | Educational budget API with transcription, tool calling and speech synthesis | Java, Spring Boot, Spring AI |
-| [Tournament manager](https://github.com/eovitu/torneio-pebolim) ([demo](https://torneio-pebolim.vercel.app)) | Scoring, standings and brackets, with tested game rules | React, TypeScript, Supabase |
-| [Os Doces da Pati](https://github.com/eovitu/doces-da-pati) ([live](https://doces-da-pati.vercel.app)) | Client storefront with cart, WhatsApp ordering and an admin area | Next.js, TypeScript, Firebase |
-
-I am also one of the two tech leads of [Emprega.co](https://github.com/emprega-co), a job platform for a social impact business in Paraisópolis, built with Java, Spring Boot and React Native. The code is private.
-
-## Tools
-
-<img src="https://skillicons.dev/icons?i=java,spring,postgres,mysql,docker,aws,azure,git,githubactions,postman,js,ts,react,nextjs,firebase,supabase&theme=dark&perline=8" alt="Java, Spring, PostgreSQL, MySQL, Docker, AWS, Azure, Git, GitHub Actions, Postman, JavaScript, TypeScript, React, Next.js, Firebase and Supabase" />
+[Portfolio](https://www.eovitu.com.br) · [LinkedIn](https://www.linkedin.com/in/eovitu)
